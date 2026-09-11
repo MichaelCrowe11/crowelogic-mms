@@ -30,7 +30,7 @@ Select these events from the Event Catalog:
 
 After clicking "Create", Clerk will show you a **Signing Secret** that looks like:
 \`\`\`
-whsec_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+whsec_REDACTED_ROTATE_IN_CLERK
 \`\`\`
 
 ### 4. Add to Vercel Environment Variables
